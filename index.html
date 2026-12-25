@@ -30,12 +30,14 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
 <ul>
 <li>Uploads a finished video as a private video, with its title, description, tags and cover.</li>
 <li>Checks that the video has arrived and that YouTube has processed it.</li>
+<li>Puts it into the playlist of the channel.</li>
+<li>Corrects the title, the description and the tags of a video of the channel when the owner asks for it.</li>
 </ul>
 
 <h2>What it does not do</h2>
 <ul>
 <li>It never makes a video public. The owner watches each one in YouTube Studio and opens it by hand.</li>
-<li>It does not change or delete videos, and it does not read or write comments.</li>
+<li>It never deletes a video, and it does not read or write comments.</li>
 <li>It does not work with any other channel.</li>
 </ul>
 
@@ -44,8 +46,7 @@ footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
 
 <h2>What it asks Google for</h2>
 <ul>
-<li><code>youtube.upload</code>: to upload the videos and their covers.</li>
-<li><code>youtube.readonly</code>: to make sure that the right channel is signed in, and to see whether an uploaded video is there and has been processed.</li>
+<li><code>youtube</code> (manage your YouTube account): there is no narrower permission for adding a video to a playlist. The program uses it only for what is listed above, and to make sure that the right channel is signed in.</li>
 </ul>
 
 <footer><a href="privacy.html">Privacy policy</a></footer>
